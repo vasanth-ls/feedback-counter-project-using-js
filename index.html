@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Message counter</title>
+       
+        <style>
+            *{
+                margin: 0;;
+                padding: 0;
+                
+            }
+            .container{
+                width: 400px;
+                background-color: white;
+                padding: 20px;
+            }
+            body{
+                background-color:  #f2f2f2;
+                font-family: Arial, Helvetica, sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+            h1{
+                margin-bottom: 15px;
+            }
+            textarea{
+                width: 400px;
+                height: 120px;
+                resize: none;
+                margin-top: 20px;
+                
+            }
+            .counter{
+                text-align: right;
+                margin-top: 10px;
+            }
+            .warning{
+                color: red;
+                margin-top: 10px;
+                
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="container">
+
+            <h1 style="color: blueviolet;">Live Character Counter</h1>
+            <p>200 Character Max</p>
+    <!-- eipo message or multiple lines la eirukuna apo textarea ude pannnanuam  -->
+
+            <textarea id="area" placeholder="Enter the message " maxlength="200"></textarea>
+            <p class="counter">0/200 Character</p>
+            <p class="warning"></p>
+        </div>
+        <script src="script.js"></script>
+        
+    </body>
+</html>
